@@ -44,9 +44,9 @@ export default function Footer() {
     <footer className="relative py-16 px-6 border-t border-[#C59F52]/25 text-center bg-[#F2ECE0]/60 backdrop-blur-md">
       <div className="max-w-3xl mx-auto flex flex-col items-center">
         <img
-          src="/images/floral-garland.jpg"
+          src="/images/floral-garland.png"
           alt=""
-          className="w-44 sm:w-56 h-auto mix-blend-multiply opacity-90 mb-4 pointer-events-none select-none"
+          className="w-44 sm:w-56 h-auto opacity-95 mb-4 pointer-events-none select-none"
         />
 
         <h3 className="font-serif text-3xl sm:text-4xl text-[#112A24] font-light">

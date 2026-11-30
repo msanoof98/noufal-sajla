@@ -51,9 +51,9 @@ export default function InitialLoader({ onDismiss }) {
         </div>
 
         <img
-          src="/images/floral-garland.jpg"
+          src="/images/floral-garland.png"
           alt=""
-          className="w-40 sm:w-48 h-auto mt-2 mix-blend-multiply opacity-90 pointer-events-none"
+          className="w-40 sm:w-48 h-auto mt-2 opacity-95 pointer-events-none"
         />
       </motion.div>
 

@@ -69,12 +69,12 @@ export default function HeroSection() {
       {/* Monumental Centered Couple Display with Realistic Botanical Crest */}
       <div className="relative z-10 w-full max-w-5xl mx-auto text-center flex flex-col items-center my-4 sm:my-6">
         <motion.img
-          src="/images/floral-garland.jpg"
+          src="/images/floral-garland.png"
           alt="Watercolor garden roses and eucalyptus garland"
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 0.95, scale: 1 }}
           transition={{ delay: 0.2, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="w-56 sm:w-72 md:w-80 h-auto mix-blend-multiply -mb-2 sm:-mb-3 pointer-events-none select-none"
+          className="w-56 sm:w-72 md:w-80 h-auto -mb-2 sm:-mb-3 pointer-events-none select-none"
         />
 
         <div className="overflow-hidden py-1 px-2">
